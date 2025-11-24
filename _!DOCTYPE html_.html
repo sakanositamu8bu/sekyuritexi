@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>WebView風 Google検索</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>アプリ内でGoogle検索</h1>
+    <input type="text" id="searchBox" placeholder="検索ワードを入力">
+    <button id="searchBtn">検索</button>
+  </header>
+
+  <main>
+    <!-- iframeでGoogleを表示 -->
+    <iframe id="webview" src="https://www.google.com" frameborder="0"></iframe>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

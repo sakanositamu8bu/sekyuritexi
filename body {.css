@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+header {
+  background: #4285f4;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+header h1 {
+  flex: 1;
+  margin: 0;
+  font-size: 18px;
+}
+
+#searchBox {
+  padding: 5px;
+  font-size: 14px;
+  margin-right: 5px;
+}
+
+#searchBtn {
+  padding: 6px 12px;
+  background: white;
+  color: #4285f4;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#searchBtn:hover {
+  background: #e0e0e0;
+}
+
+main {
+  height: calc(100vh - 50px);
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
